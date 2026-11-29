@@ -12,6 +12,8 @@ I improved the GeoLens reader using five design fundamentals, one at a time. I o
 
 ![GeoLens article page after the five moves](after-article.png)
 
+Both screenshots show the same page (`/articles/lagos-waterfront`) at the same desktop width (1440px), so they can be compared directly.
+
 ## The five moves
 
 | Move | What I changed (be specific) | Quick rule I applied |
@@ -22,7 +24,7 @@ I improved the GeoLens reader using five design fundamentals, one at a time. I o
 | **Contrast** | I wrote `design/contrast-check.mjs`, which reads the colour tokens from `app/styles.css` and checks 16 text/background pairs in light and dark themes. Every pair passes 4.5:1; the lowest is white on the primary button (4.80:1). I turned the hard-coded tagline colour (`#d1dce6`) and masthead border colours into tokens (`--on-masthead-muted`, `--masthead-line`) so the script can check them. | At least 4.5 to 1 for normal text |
 | **Consistency** | One primary button style (`.button`) and one secondary style (`.button-quiet`), with the same height, corners and font. The hard-coded hover colour `#065c60` is now the `--secondary-hover` token. A new `--tap-min: 44px` token sets the minimum height of buttons, inputs, selects, the menu button, masthead links and theme button, mobile nav links, the breaking-news link, timeline rows and standalone links such as "See all". These were 38–42px before. | One font, one primary button style |
 
-**Note on fonts:** the reader uses two font families, Georgia for headings and the system sans-serif for body text. I kept this pairing, because a serif headline over a plain body font is a familiar, trustworthy news style.
+**Note on fonts:** the rule above says one font; the course allows at most two. The reader uses two font families, Georgia for headings and the system sans-serif for body text. I kept this pairing, because a serif headline over a plain body font is a familiar, trustworthy news style.
 
 ## Contrast results, before → after
 
@@ -53,4 +55,4 @@ Every pair passed before and still passes, so no colour needed fixing. The only 
 
 **Which change made the biggest difference, and why? What would I do next to make it feel more trustworthy to my persona?**
 
-LEARNER TO WRITE (2–3 sentences)
+Putting the article intro, image and body copy into one column with a single left edge made the biggest difference. Before, the three parts started at three different points, so the page felt loose; now the eye runs straight down from the headline to the Quick Brief and the reading line is a comfortable width. To make it feel more trustworthy to my persona, I would next add a verification badge (word plus icon) beside each key claim and turn the plain-text source list into clickable sources with the publisher and date, so readers can see where every statement comes from.
