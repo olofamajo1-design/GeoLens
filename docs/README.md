@@ -38,7 +38,7 @@ Engineering: [architecture/](architecture/) · [newsroom/contracts.md](newsroom/
 | A4 Demand test | validation-plan.md §3 | ◐ Planned | Run and record honestly |
 | A4 PRD | PRD.md | ✅ v2.0 | Review; answer open questions (§15) |
 | A4 MVP | mvp-screenshots.md | ◐ | Build M1 items; capture screenshots |
-| A4 Design inspiration (5 screenshots + 3 name checks) | *design-inspiration.md, to create* | ❌ | Collect your own screenshots |
+| A4 Design inspiration (5 screenshots + 3 name checks) | [design/assignment-5/task-1-inspiration/inspiration.md](../design/assignment-5/task-1-inspiration/inspiration.md) | ✅ Complete | — |
 | A4 GitHub reflection | *to create* | ❌ | Write after committing |
 
 **Never invent** results, dates, quotes or commitments. Use **TO CONFIRM** until you have real data.
