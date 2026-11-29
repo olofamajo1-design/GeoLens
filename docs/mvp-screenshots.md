@@ -1,27 +1,33 @@
-# GeoLens AI — MVP Screenshots and Evidence
+# GeoLens — MVP Screenshots and Evidence
 
-**Related PRD:** [GeoLens PRD](PRD.md), Section 6  
-**Status:** Screenshot capture pending. This is a submission checklist, **not proof that a screen is implemented or tested**.
+| | |
+|---|---|
+| **Version** | 2.0 — 29 November 2026 |
+| **Related** | [PRD.md](PRD.md), Sections 9 and 12 |
+| **Rule** | Screenshots must come from the **running prototype**. A mockup must be labelled "MOCKUP". Unbuilt screens are marked NOT IMPLEMENTED. |
 
-The screenshots should come from the **actual GeoLens prototype** and demonstrate the proposed first-time reader journey using the Russia–Ukraine war as a clearly labeled validation example. Use properly attributed, authorized sources and make uncertainty visible. Do not use illustrative stock images or AI-generated mockups as screenshots of working functionality.
+## 1. Screenshot list
 
-| # | Screenshot filename (save inside `docs/screenshots/`) | What the screenshot must show | MVP feature demonstrated | Status |
-|---|---|---|---|---|
-| 1 | `01-homepage.png` | GeoLens homepage and the Russia–Ukraine demo-story entry point | Reader journey: entry | TO CAPTURE |
-| 2 | `02-quick-brief.png` | Event headline, concise summary, key facts, clear dates | Must: Quick Brief | TO CAPTURE |
-| 3 | `03-historical-timeline.png` | Dated and attributed historical events leading to the war | Must: historical timeline | TO CAPTURE |
-| 4 | `04-conflicting-accounts.png` | Different attributable claims, areas of agreement/disagreement and uncertainty | Must: competing accounts | TO CAPTURE |
-| 5 | `05-evidence-sources.png` | Source names, publication dates, working citations and uncertainty labels | Must: traceable evidence | TO CAPTURE |
-| 6 | `06-mobile-experience.png` | Responsive rendering of the same demo-story journey on a mobile viewport | Reader experience: mobile usability | TO CAPTURE |
+Save files in `docs/screenshots/`. Run the app with `npm run dev` and open http://localhost:5173. Alternatively, run `npm run test:browser` with `GEOLENS_SCREENSHOTS` set to a folder, which captures desktop and mobile images automatically.
 
-## Capture and submission checklist
+| # | File | Must show | Requirement | Can capture now? | Status |
+|---|---|---|---|---|---|
+| 1 | `01-homepage.png` | Homepage with coverage groups | FR-08 | ✅ Yes (synthetic stories) | TO CAPTURE |
+| 2 | `02-quick-brief.png` | Story headline, summary, verification banner, Quick Brief | FR-01 | ✅ Yes on a synthetic story; ⏳ Russia–Ukraine after M1 | TO CAPTURE |
+| 3 | `03-historical-timeline.png` | Background and dated timeline | FR-02 | ✅ Yes on a synthetic story | TO CAPTURE |
+| 4 | `04-conflicting-accounts.png` | Competing accounts with statuses | FR-03, FR-04 | ❌ **NOT IMPLEMENTED** | Build in M1 |
+| 5 | `05-evidence-sources.png` | Sources with publisher, date and working link | FR-05 | ⚠️ Partial: text-only sources today | Rebuild in M1 |
+| 6 | `06-mobile-experience.png` | Story page on a 360–390 px viewport | FR-06 | ✅ Yes | TO CAPTURE |
 
-- Capture each view **directly from the running GeoLens prototype** (browser or Antigravity preview).
-- Where a screen is not implemented, mark it **NOT IMPLEMENTED** instead of fabricating proof. A design mockup may be included **only if clearly labeled as a mockup**, not a working MVP screenshot.
-- Verify that visible story details, dates and source attributions are accurate and authorized before sharing screenshots.
-- Save screenshots in `docs/screenshots/` using the filenames listed above.
-- After images exist, embed them below or beside this table with Markdown image links, for example: `![Quick Brief screen](screenshots/02-quick-brief.png)`.
-- Add one brief caption to each image describing its role in the MVP journey and what is or is not functional.
-- **Separate assignment requirement:** keep the five external design-inspiration screenshots and the three product-name checks in a different submission section or document; they are not evidence of a working GeoLens MVP.
+Captions must say whether the content is **synthetic** or **real**.
 
-**Current evidence:** No actual MVP screenshots have been provided for this document yet. **TO CONFIRM:** captured screens, implementation status and any usability-test results.
+## 2. Embedded screenshots
+
+*Add images here once captured, for example:*
+`![Quick Brief on a synthetic story](screenshots/02-quick-brief.png)`
+
+**Current evidence:** none captured yet.
+
+## 3. Kept separate
+
+The five **design-inspiration** screenshots and the three product-name checks (Assignment 4, Task 5) belong in their own document. They are not evidence of a working MVP.

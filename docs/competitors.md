@@ -1,61 +1,89 @@
-# GeoLens — Assignment 3, Task 2: Competitor Research and Verification
+# GeoLens — Competitor Research
 
-**Updated:** 22 November 2026  
-**Problem:** Readers who follow international news sometimes seek historical background, conflicting perspectives and evidence about important events. GeoLens proposes an integrated news intelligence experience connecting these activities.  
-**Market:** Nigerian readers and services accessible online in Nigeria; Ground News is a clear international comparison.  
-**Research status:** Five products reviewed through published official materials. Personal checks are distinguished from source-based research.
+| | |
+|---|---|
+| **Document** | Competitive analysis (Assignment 3, Task 2) |
+| **Version** | 2.0 — 29 November 2026 (v1.0: 22 November 2026) |
+| **Market** | Readers in Nigeria using services available online in Nigeria |
+| **Method** | Official product pages ([source register](#6-source-register)) plus the learner's own checks ([Section 5](#5-learner-verification-record)) |
 
-## A. Competitor table (five required)
+## 1. The real competitor: "Google it"
 
-| # | Product / official link | Who it serves | Price | One established strength | One limitation / GeoLens opportunity (not a proved competitor flaw) | Learner personally checked? |
+Interviews showed that the alternative people actually use today is **leaving the social-media post to search Google or YouTube** (3/5), or relying on their own checking habits (2/5). See [research-findings.md](research-findings.md), I5. Any product has to beat this free, familiar habit, not just other news apps.
+
+| Alternative | What people get | What it costs them |
+|---|---|---|
+| Google search + YouTube (status quo) | Unlimited free information | Time spent; jumping between tabs; deciding alone which source to trust |
+
+## 2. Competitor table (five required)
+
+| # | Product | Who it serves | Price | Proven strength | Opportunity for GeoLens *(a hypothesis, not a proven flaw)* | Learner checked? |
 |---|---|---|---|---|---|---|
-| 1 | [Ground News](https://ground.news/about) | People comparing how outlets cover the same story; international audience | [Subscription plans](https://ground.news/subscribe) offered; exact Nigeria-specific pricing **UNVERIFIED** | Compares coverage and presents source bias, factuality and ownership information [S1–S3] | GeoLens could centre a connected *historical and geopolitical explanation* alongside source comparison. Ground News also offers context, so the difference is **unproven**. | **Opened previously; specific personal finding not recorded — verification incomplete** |
-| 2 | [Perplexity](https://www.perplexity.ai/hub) | People researching questions and wanting AI-assisted explanations | Free core access plus paid plans; current local plan pricing **UNVERIFIED** [S4–S5] | AI answers and deeper research with source citations [S4] | GeoLens proposes a *news-event-specific journey*, with historical timelines, competing claims and editorial verification statuses. Whether this is better than Perplexity is **UNTESTED**. | **NO — not reported personally checked** |
-| 3 | [Google News](https://news.google.com/) | Readers discovering reporting from multiple publishers | Core news discovery free to access; linked publisher content may require payment; individual pricing **UNVERIFIED** | Full Coverage brings together resources, perspectives and context [S6] | GeoLens proposes a guided narrative connecting an event's history, geopolitical causes and claim-level evidence; this is **not yet proven unique**. | **YES — learner confirmed Full Coverage presents multiple sources/perspectives; date not recorded** |
-| 4 | [DUBAWA](https://dubawa.org/) | Readers and journalists seeking verification of public claims in African contexts | Public fact-check pages accessible; charges for other services **UNVERIFIED** | Publishes fact-checks, explains its checking process, and offers in-depth content [S7] | GeoLens proposes connecting a claim's verification to a continuing event timeline. DUBAWA already has explainers/in-depth material; absence of comparable features is **NOT ESTABLISHED**. | **NO — not reported personally checked** |
-| 5 | [Channels Television](https://www.channelstv.com/) | Nigerian television and online news audiences | Public news and programmes accessible online; other fees **UNVERIFIED** | Reporting *and* analysis, including *Politics Today* and *Sunrise Daily* [S8–S10] | GeoLens proposes interactive, user-led exploration of historical events and source-linked claims; we have **not proved** these are absent from Channels. | **YES — learner reports checking its programmes; no visit date recorded** |
+| 1 | [Ground News](https://ground.news/about) | People comparing how outlets cover the same story; international | Subscriptions offered [S3]; Nigeria pricing **UNVERIFIED** | Compares coverage across outlets, with bias, factuality and ownership ratings [S1–S3] | GeoLens could add a **historical timeline and claim-level evidence** to source comparison. Ground News also offers context, so the difference is **unproven**. | **Partly** — opened, no specific finding recorded |
+| 2 | [Perplexity](https://www.perplexity.ai/hub) | People researching questions with AI | Free core plus paid plans [S4–S5]; local pricing **UNVERIFIED** | AI answers and deeper research with source citations [S4] | GeoLens offers a **ready-made, editor-reviewed explainer per news event**, instead of an answer the user must prompt for. Whether that is better is **UNTESTED**. | No |
+| 3 | [Google News](https://news.google.com/) | Readers discovering reporting from many publishers | Free to use; some publisher content is paywalled | Full Coverage brings together sources, perspectives and context [S6] | GeoLens offers a **guided narrative** connecting history, causes and evidence. Not yet proven unique. | **Yes** — confirmed Full Coverage shows multiple sources and perspectives (date not recorded) |
+| 4 | [DUBAWA](https://dubawa.org/) | Readers and journalists checking public claims in Africa | Public fact-checks free; other services **UNVERIFIED** | Publishes fact-checks and explains its checking process; has in-depth content [S7] | GeoLens connects a claim's check to the **wider story and its timeline**. DUBAWA already has explainers, so a gap is **NOT ESTABLISHED**. | No |
+| 5 | [Channels Television](https://www.channelstv.com/) | Nigerian TV and online news audiences | Public news free online | Reporting **and** analysis, e.g. *Politics Today*, *Sunrise Daily* [S8–S10] | GeoLens offers **self-paced, interactive** exploration of background and sources, rather than scheduled programmes. Absence of this at Channels is **not proved**. | **Yes** — checked programme pages (date not recorded) |
 
-**What “weakness” means here:** The final column states an *opportunity for investigation* rather than an asserted defect. GeoLens's planned features do not yet establish a better user experience, unique functionality or customer willingness to pay.
+**Also worth watching (not one of the five required):** general AI chat assistants such as ChatGPT, which many readers may already use to ask "why is this happening?". Not yet researched; to be added with official sources if it comes up in v2 interviews.
 
-## B. Tutor reflection 1 — What did AI get wrong, fail to support, or describe incompletely? How did you catch it?
+## 3. Feature comparison
 
-> My initial competitor description focused on Channels Television as a breaking-news broadcaster. Further research showed that it also provides analysis through programmes such as *Politics Today* and *Sunrise Daily*. I found this by checking the broadcaster's official programme pages.
+✔ = confirmed by an official source · ? = not checked (do **not** read as "missing") · Manual = the user does it themselves · Planned = GeoLens roadmap
 
-**Verification and qualification:** Channels' official programme descriptions support this correction [S8–S10]. The original characterisation was **incomplete**, not proof that the broadcaster lacks contextual or analytical journalism. The learner reports visiting the programme pages, but the exact visit date and screenshot were not supplied.
+| Capability | Google + YouTube | Ground News | Perplexity | Google News | DUBAWA | Channels TV | **GeoLens** |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Multiple outlets on one story | Manual | ✔ | ? | ✔ | ? | ? | Planned |
+| Source bias or reliability info | Manual | ✔ | ? | ? | ? | ? | Planned |
+| Citations for claims | Manual | ? | ✔ | ? | ✔ | ? | **Built (text, not links)** |
+| Historical background / timeline | Manual | ? | ? | ✔ (context) | ✔ (in-depth) | ✔ (analysis) | **Built** |
+| Claim-by-claim verification status | Manual | ? | ? | ? | ✔ | ? | Planned |
+| Nigerian / African focus | — | ? | ? | ? | ✔ | ✔ | **Built (sections)** |
+| Human editorial review | — | ? | ? | ? | ✔ | ? | Planned (approval gate in database) |
 
-## C. Tutor reflection 2 — Find the gap
+*"Built" refers to what the current prototype shows, using fictional stories. See [PRD.md](PRD.md), Section 9.*
 
-> Unlike a conventional news feed or a standalone fact-checking platform, GeoLens aims to combine historical background, geopolitical explanations, multiple perspectives and source-backed verification in one connected experience.
+## 4. Reflections
 
-**Product hypothesis:** GeoLens would connect discovery → historical timeline → competing perspectives → evidence and claim status → follow-up explanation. These are **proposed features**, not a working, user-tested advantage. Ground News already supplies perspectives and context; Google News already groups multiple perspectives; Perplexity already provides AI research and citations [S1–S6]. A real user comparison is needed to discover whether GeoLens offers a meaningful improvement.
+### 4.1 What did AI get wrong, and how did I catch it?
 
-## D. Learner verification record
+> My first competitor description treated Channels Television as only a breaking-news broadcaster. When I checked its official programme pages, I found it also offers analysis through programmes such as *Politics Today* and *Sunrise Daily* [S8–S10]. The AI description was incomplete, so I corrected it.
 
-| Platform | What the learner has actually reported | Personal check status | Missing information |
+### 4.2 Where is the gap?
+
+> Each competitor does one part well: Ground News and Google News compare outlets, Perplexity answers questions with citations, and DUBAWA checks claims. Our interviewees still stitch these pieces together themselves. GeoLens aims to put **background, competing accounts and evidence for each claim on one page per story**, with a Nigerian and African point of view.
+
+This is a **hypothesis**. The comparison test in [validation-plan.md](validation-plan.md) is how we find out whether it is a real advantage.
+
+### 4.3 Positioning
+
+| | Lots of context and history | Little context |
+|---|---|---|
+| **Claim-level evidence** | **GeoLens (target)** | DUBAWA |
+| **Outlet-level comparison** | Ground News (partly) | Google News |
+| **Ask-your-own-question** | Perplexity | Google search |
+
+## 5. Learner verification record
+
+The tutor requires **at least three** rows verified personally. **Currently: 2 complete, 1 partial.**
+
+| Platform | What the learner reported | Status | Still needed |
 |---|---|---|---|
-| Channels Television | Checked; selected the correction about its analytical programmes | **Yes — programme function confirmed** | Personal visit date and optional screenshot |
-| Google News | Specifically confirmed that Full Coverage brings together different sources and perspectives | **Yes — feature confirmed** | Personal visit date and optional screenshot |
-| Ground News | Previously marked “opened/different” but did not describe any difference or confirm a specific feature | **Opened, but not adequately documented as verified** | Open official page and record one specific feature actually observed; date |
-| Perplexity | No personal check reported | **Not checked personally** | Optional personal check |
-| DUBAWA | No personal check reported | **Not checked personally** | Optional personal check |
+| Channels Television | Confirmed analysis programmes | ✔ Verified | Visit date |
+| Google News | Confirmed Full Coverage shows several sources and perspectives | ✔ Verified | Visit date |
+| Ground News | Opened, but no specific feature written down | ◐ Partial | **Open [ground.news](https://ground.news/about), write down one feature you saw, and the date** |
+| Perplexity | — | Not checked | Optional |
+| DUBAWA | — | Not checked | Optional |
 
-**Tutor requirement:** Verify at least three rows by personally visiting the links and confirming claims. **Currently two have a clearly described personal check**, so one more documented check is still required. Do not invent a date, observation or screenshot.
-
-## E. Official source register (links supporting platform claims)
+## 6. Source register
 
 - **[S1]** Ground News — About: https://ground.news/about
 - **[S2]** Ground News — Rating system: https://ground.news/rating-system
-- **[S3]** Ground News — Subscriptions and coverage comparison: https://ground.news/subscribe
-- **[S4]** Perplexity — Product overview (answers, citations, research, free and paid access): https://www.perplexity.ai/hub
-- **[S5]** Perplexity — Subscription plan comparison: https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you
-- **[S6]** Google News Help — Full Coverage (computer): https://support.google.com/googlenews/answer/9005601?co=GENIE.Platform%3DDesktop&hl=en
-- **[S7]** DUBAWA — Official site and fact-check process: https://dubawa.org/
-- **[S8]** Channels Television — About us: https://www.channelstv.com/aboutus/
+- **[S3]** Ground News — Subscriptions: https://ground.news/subscribe
+- **[S4]** Perplexity — Product overview: https://www.perplexity.ai/hub
+- **[S5]** Perplexity — Plan comparison: https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you
+- **[S6]** Google News Help — Full Coverage: https://support.google.com/googlenews/answer/9005601?co=GENIE.Platform%3DDesktop&hl=en
+- **[S7]** DUBAWA — Official site: https://dubawa.org/
+- **[S8]** Channels Television — About: https://www.channelstv.com/aboutus/
 - **[S9]** Channels Television — Politics Today: https://www.channelstv.com/programmes/politics-today/
-- **[S10]** Channels Television — Programmes (including Sunrise Daily): https://www.channelstv.com/programs/
-
-## F. Outstanding learner action
-
-1. Visit [Ground News](https://ground.news/about) or [its subscriptions/features page](https://ground.news/subscribe) and write **one thing you personally confirmed** (for example, if actually visible to you, comparing multiple publishers' coverage). Record your check date if known.
-2. If a previous “different” selection referred to a real discrepancy, identify the original claim and what the page actually said. Otherwise, correct the selection without inventing a discrepancy.
-3. Confirm the table and reflections reflect your learning before submitting. Preserve source citations and **UNVERIFIED** labels for unresolved claims.
+- **[S10]** Channels Television — Programmes: https://www.channelstv.com/programs/

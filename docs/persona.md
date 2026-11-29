@@ -1,39 +1,72 @@
-# GeoLens — Assignment 3, Task 5: Evidence-Based Customer Persona
+# GeoLens — Customer Personas
 
-**Persona:** Reader P02 (anonymised Participant 2)  
-**Research interview:** 21 November 2026, face-to-face; permission to take notes confirmed  
-**Target audience (current working definition):** People who follow international news and want deeper understanding, regardless of profession.  
-**Evidence standard:** Based on P02's actual interview and the researcher's later confirmation of age range and city. Unknown details are not invented. This is one participant, not a composite.
-
-## Persona table — tutor's required fields
-
-| Field | Evidence-based answer |
+| | |
 |---|---|
-| **Name and age range** | **Reader P02** (anonymised label); **35 years or older** (confirmed by researcher after the interview). Exact age **NOT RECORDED**. |
-| **Job and where they live** | Described at interview as **“Working Class”**; **Abuja, Nigeria** (confirmed afterward). Specific occupation or job title **NOT RECORDED**. |
-| **A typical day (2–3 lines)** | **NOT ESTABLISHED BY THE INTERVIEW.** P02 said news reaches them through social-media algorithmic recommendations or pop-ups. Their usual working schedule, daily routine, and frequency or time of news consumption were **NOT RECORDED**. |
-| **Their problem, in their own words (real quote)** | “The story around the Iran US and Israel, except for when people talk about it i dont have any inight” — P02, Question 3. Original wording retained. |
-| **What they do about it today** | P02 reported following news surfaced by social media. After encountering a film about Nigeria's 1976 coup, they said they researched the subject further using **YouTube and Google** (Question 7). |
-| **What they care about most** | **NOT EXPLICITLY RANKED.** Interview responses indicate interest in historical background (Gaza and events before 7 October), conflicting accounts (Palestine–Israel land ownership), and uncertainty about claims (Hamas and IDF). These are **researcher interpretations of possible priorities**, not a directly stated top priority. |
+| **Document** | Evidence-based personas (Assignment 3, Task 5) |
+| **Version** | 2.0 — 29 November 2026 |
+| **Rule** | Each persona is **one real participant**. Facts come only from their interview. Unknown details are marked **NOT RECORDED** and are not invented. |
 
-## Evidence trail: P02's own responses
+The target user is **Nigerian adults (18+) who find international news on social media and want to understand it more deeply** ([problem.md](problem.md)). Two personas cover the two groups we met: a working adult and a student.
 
-- **Q1 — Where news comes from:** “Through the algorithm around my social media pop ups”
-- **Q3 — What was unclear:** “The story around the Iran US and Israel, except for when people talk about it i dont have any inight”
-- **Q4 — What background was wanted:** “The same Israel US and Iran conflict especially gaza and pre october 7th”
-- **Q5 — Conflicting accounts:** “Palestine and Israel land ownership issues”
-- **Q6 — Uncertain claims:** “The claims of Hamas and IDF”
-- **Q7 — What they did:** “The 1976 coup  in Nigeria. I want a movie that was speaking about it so i research more on youtube and google to hav a better understanding of it”
-- **Q8 — Their perception:** “i notice bias in reporting from the western media”
+---
 
-These are P02's statements, **not independent verification** of any news claim or allegation of media bias.
+## Primary persona — "The Context Seeker" (P02)
 
-## How this persona informs GeoLens (proposed, not validated)
+| Field | Evidence |
+|---|---|
+| **Name / age range** | Reader P02 (anonymised) · **35+** (confirmed after the interview) |
+| **Job / location** | Described self as "Working Class" · **Abuja, Nigeria**. Exact occupation NOT RECORDED. |
+| **A typical day** | NOT RECORDED. Known: news reaches P02 through social-media recommendations and pop-ups rather than a news app they open themselves. |
+| **Problem, in their words** | "The story around the Iran US and Israel, except for when people talk about it i dont have any inight" |
+| **What they do today** | After watching a film about Nigeria's 1976 coup, researched it "on youtube and google to hav a better understanding of it". |
+| **What they care about** *(our interpretation, not ranked by P02)* | The history behind conflicts ("gaza and pre october 7th"); disputed facts ("Palestine and Israel land ownership"); competing claims ("The claims of Hamas and IDF"); fair reporting ("i notice bias in reporting from the western media"). |
 
-P02's experiences are relevant to the idea of putting historical explanations, source-backed claims and differing perspectives in a single reader experience. GeoLens **aims** to reduce the need to move among scattered sources, but P02 **was not shown or asked to use GeoLens**. No measurable time saving, usage commitment, or willingness to pay has been established.
+**Goals:** understand *why* a conflict is happening; hear more than one side.
+**Frustrations:** depends on other people's talk for insight; sees Western coverage as biased (P02's perception, not a verified finding).
+**Channels:** social-media feeds, YouTube, Google.
 
-## Scope and limitations
+**What GeoLens must do for P02**
 
-The researcher's revised initial audience is **international-news followers seeking deeper understanding regardless of profession**, broader than the earlier student-and-young-adult hypothesis. P02 illustrates *one* person in that broader audience; P02 cannot represent all such readers. Five exploratory interviews support further investigation, not market-wide claims.
+- Open fast from a link shared on social media.
+- Lead with **background and a timeline** ("what happened before").
+- Show **each side's claim with its source**, including non-Western sources, so P02 can judge bias for themselves.
 
-**Unknown and intentionally left blank:** specific occupation; exact age; typical day; news-consumption frequency; ranked top priority; actual cost of seeking background information; willingness to use or pay for GeoLens. A short follow-up with P02 would be needed to fill the tutor's “typical day” field with real observations.
+---
+
+## Secondary persona — "The Quick Checker" (P01)
+
+| Field | Evidence |
+|---|---|
+| **Name / age range** | Reader P01 (anonymised) · age NOT RECORDED |
+| **Job / location** | University student · location NOT RECORDED |
+| **A typical day** | NOT RECORDED. Known: gets news from "the internet, social media and news but basically social media". |
+| **Problem, in their words** | "the background story and developing issues that lead to U-Israel VS Iran" |
+| **What they do today** | "i saw bombardment videos on tiktok in the Russia Ukraine war so i went on google to search the more about it" |
+| **What they care about** *(our interpretation)* | Background to wars; hearing both sides of a dispute (End SARS: "The Protesters side and the government side"); military technology ("The war tech of Iran"). |
+
+**Goals:** get the story behind a viral video, quickly.
+**Frustrations:** short videos show *what* happened but not *why*.
+**Channels:** TikTok, Google.
+
+**What GeoLens must do for P01**
+
+- Give a **30-second Quick Brief** first, with depth available on tap.
+- Work well on a phone.
+- Cover the events that go viral (wars, protests).
+
+---
+
+## Anti-persona — who GeoLens is not for (yet)
+
+**The interest-led skimmer (based on P05).** P05 says "I have always understood most of the the news as I do follow up". They follow only "catchy" topics and already check stories for "coherence and consistency". P05 may still value source comparison, but is **unlikely to feel the background problem**. We should not build for this reader first.
+
+Also out of scope for now: people who follow only entertainment or sport news, and professional analysts or traders who need specialist data feeds.
+
+## Gaps to fill with a 5-minute follow-up
+
+| Persona | Missing |
+|---|---|
+| P02 | Occupation, typical day, how often they look things up, any paid subscriptions |
+| P01 | Age range, city, typical day, how often they look things up |
+
+Use the profile block and Q9–Q10 from the [v2 script](interview-script.md#5-v2-script--for-the-next-round).
