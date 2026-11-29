@@ -4,7 +4,7 @@ Design work for Assignments 5 and 6, one folder per task. Shared files (`tokens.
 
 | Assignment | Task | What it is | File(s) | Status |
 |---|---|---|---|---|
-| 5 | 1 | Design inspiration critique of two competitor screens | [inspiration.md](assignment-5/task-1-inspiration/inspiration.md), [ground-news-mobile.jpg](assignment-5/task-1-inspiration/ground-news-mobile.jpg) | Learner to finish |
+| 5 | 1 | Design inspiration critique of two competitor screens | [inspiration.md](assignment-5/task-1-inspiration/inspiration.md), [ground-news-story-page.jpg](assignment-5/task-1-inspiration/ground-news-story-page.jpg), [ground-news-mobile.jpg](assignment-5/task-1-inspiration/ground-news-mobile.jpg) | Done |
 | 5 | 2 | Five design fundamentals applied to the reader styles | [before-article.png](assignment-5/task-2-five-moves/before-article.png) | Not started |
 | 5 | 3 | Brand sheet: personality, voice, name, logo | — | Not started |
 | 5 | 4 | Colour, type and spacing tokens with contrast tests | — | Not started |
@@ -19,5 +19,4 @@ Design work for Assignments 5 and 6, one folder per task. Shared files (`tokens.
 
 ## Placeholders still to complete
 
-- [inspiration.md](assignment-5/task-1-inspiration/inspiration.md): "LEARNER TO ADD": the Ground News desktop story page screenshot (dark mode).
 - Task 2: the "before" screenshot is in place; the style changes, `five-moves.md` and the "after" screenshot are not done yet.

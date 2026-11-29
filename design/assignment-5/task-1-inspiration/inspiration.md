@@ -24,7 +24,9 @@ I want my product to feel **calm and trustworthy** like **the Ground News story 
 
 ## Screenshots
 
-**Ground News story page (desktop, dark mode):** LEARNER TO ADD (save as `ground-news-story-dark.png` in this folder)
+**Ground News story page (desktop, dark mode):**
+
+![Ground News story page in dark mode: headline, AI summary bullets and Coverage Details sidebar](ground-news-story-page.jpg)
 
 **Ground News mobile app (two phone screens):**
 
