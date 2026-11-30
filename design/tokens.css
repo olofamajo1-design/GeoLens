@@ -1,0 +1,55 @@
+/* GeoLens design tokens: shared by every design task.
+   Google Fonts (Source Serif 4 700, Inter 400 and 700):
+   https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Serif+4:wght@700&display=swap
+   Check contrast: node design/contrast-check.mjs design/tokens.css */
+
+:root {
+  /* Colour — about 60% neutral, 30% primary, 10% accent */
+  --color-primary: #12334f;        /* navy: masthead, primary buttons, headings */
+  --color-on-primary: #ffffff;
+  --color-accent: #08777b;         /* teal: links, active tab, focus ring — use sparingly */
+  --color-on-accent: #ffffff;
+  --color-bg: #f4f6f8;
+  --color-surface: #ffffff;
+  --color-border: #d8e0e7;
+  --color-text: #112c44;
+  --color-text-muted: #526477;
+  --color-tint: #eef1f4;
+
+  /* Status — always shown with a word AND an icon, never colour alone */
+  --color-success: #1b7a3d;  --color-success-bg: #e7f4ec;   /* Confirmed */
+  --color-warning: #8a5a00;  --color-warning-bg: #fdf3e1;   /* Disputed */
+  --color-error:   #b42318;  --color-error-bg:   #fdecea;   /* Errors */
+  --color-neutral-status: #526477; --color-neutral-status-bg: #eef1f4; /* Unverified / Unknown */
+
+  /* Typography — two fonts */
+  --font-heading: "Source Serif 4", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-xs: 12px; --text-sm: 14px; --text-md: 16px; --text-lg: 20px;
+  --text-xl: 24px; --text-2xl: 32px; --text-3xl: 40px;
+  --weight-regular: 400; --weight-bold: 700;
+  --line-height-body: 1.5; --line-height-heading: 1.2;
+  --measure: 68ch;
+
+  /* Spacing (same scale as Task 2) */
+  --space-1: 4px; --space-2: 8px; --space-4: 16px; --space-6: 24px;
+  --space-8: 32px; --space-12: 48px;
+
+  /* Shape and touch */
+  --radius-sm: 4px; --radius-md: 8px; --radius-lg: 12px; --radius-pill: 999px;
+  --border-thin: 1px; --border-thick: 2px;
+  --tap-min: 44px;
+  --focus-ring: 3px solid var(--color-accent);
+}
+
+[data-theme="dark"] {
+  --color-primary: #cfe0ef;  --color-on-primary: #0c1824;  /* pale blue-grey: headings and primary buttons */
+  --color-accent: #65ded5;   --color-on-accent: #0c1824;   /* teal: links and focus only */
+  --color-bg: #0c1824; --color-surface: #132538; --color-border: #2a4156;
+  --color-text: #f0f5fa; --color-text-muted: #b0c0d0; --color-tint: #143841;
+  --color-success: #6fd39a; --color-warning: #f2c14e; --color-error: #ff8a80;
+  --color-neutral-status: #b0c0d0;
+  /* Contrast fix: dark status backgrounds (the light ones gave 1.5–2:1 with the dark-theme text colours) */
+  --color-success-bg: #133a2b; --color-warning-bg: #3a2f12;
+  --color-error-bg: #3d1d1f;   --color-neutral-status-bg: #1d3044;
+}
