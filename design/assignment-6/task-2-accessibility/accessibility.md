@@ -15,11 +15,17 @@ My keyboard and contrast checks were run by script in Edge. I have not tested wi
 ## Lighthouse accessibility score
 | | Before | After | Issues it reported (after the fixes) |
 |---|---|---|---|
-| Score (Lighthouse in Edge DevTools, mobile) | Not run before the fixes | _(add score)_ | _(add the issues, or "none reported")_ |
+| Score (Lighthouse in Edge DevTools, mobile) | Not run before the fixes | 100 | None failed (10 manual-check items listed, covered by the keyboard checks above) |
 
 Note on "Before": I did not run Lighthouse before making the fixes, and the page was not committed beforehand, so there is no before score. The "What I fixed" list below shows the problems I found and fixed with my own checks.
 
-Screenshot: lighthouse-after.png (in this folder)
+How I ran it: in an InPrivate Edge window, with Lighthouse in DevTools set to mobile and accessibility only, on the page served from http://127.0.0.1:4180/components.html. The 10 "additional items to manually check" are things Lighthouse cannot test automatically, such as keyboard focus and tab order; my keyboard checks in the table above cover them. Lighthouse does not replace a screen reader test, which I have not done.
+
+Screenshots: lighthouse-after.png (the score) and lighthouse-after-report.png (the report with the manual-check items), both in this folder.
+
+![Lighthouse accessibility score of 100 after the fixes](lighthouse-after.png)
+
+![Lighthouse report for components.html, with the 10 manual-check items](lighthouse-after-report.png)
 
 ## What I fixed
 1. `components.html`: added `role="list"` to the five lists whose bullets I hide with CSS (colour swatches, type scale, spacing scale, badges, navigation links), so they are still announced as lists in Safari with VoiceOver.

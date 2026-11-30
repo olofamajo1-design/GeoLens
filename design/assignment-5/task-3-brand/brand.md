@@ -18,7 +18,7 @@
 ## Name checks
 | Check | What I found |
 |---|---|
-| Is it easy to say and spell? | Yes: two common words, "Geo" + "Lens". LEARNER TO CONFIRM: ask one friend to spell it after hearing it. |
+| Is it easy to say and spell? | Likely yes: two common words, "Geo" + "Lens". Spoken spelling test pending: will test once the final name is chosen (see Name decision below). |
 | I searched the name on the web. Does a similar business already use it? | Yes, several products use "GeoLens", but none are news products: a Colorado State University geo-data research tool, an iPhone GPS map camera app, an AI rock and mineral identification app, an AI photo-geolocation app, a real-estate site-intelligence company in Denver, and a self-hosted map catalog (getgeolens). I will keep "GeoLens AI" for this course, but the name is crowded, so a clearer name such as "GeoLens News" may be needed before a public launch. |
 | Domain name (what I found, I did not buy anything yet) | Pending: will check once the final name is chosen (see Name decision below). |
 | Social media handle | Pending: will check once the final name is chosen (see Name decision below). |
