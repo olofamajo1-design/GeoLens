@@ -6,8 +6,8 @@ Design work for Assignments 5 and 6, one folder per task. Shared files live at t
 |---|---|---|---|---|
 | 5 | 1 | Design inspiration critique of two competitor screens | [inspiration.md](assignment-5/task-1-inspiration/inspiration.md), [ground-news-story-page.jpg](assignment-5/task-1-inspiration/ground-news-story-page.jpg), [ground-news-mobile.jpg](assignment-5/task-1-inspiration/ground-news-mobile.jpg) | Done |
 | 5 | 2 | Five design fundamentals applied to the reader styles | [five-moves.md](assignment-5/task-2-five-moves/five-moves.md), [before-article.png](assignment-5/task-2-five-moves/before-article.png), [after-article.png](assignment-5/task-2-five-moves/after-article.png); app change: [app/styles.css](../app/styles.css) (spacing and tap-size tokens, neutral breaking banner, one article column); tool: [contrast-check.mjs](contrast-check.mjs) | Done |
-| 5 | 3 | Brand sheet: personality, voice, name, logo | [brand.md](assignment-5/task-3-brand/brand.md), [logo.svg](assignment-5/task-3-brand/logo.svg) | Partly done (3 name checks to add) |
-| 5 | 4 | Colour, type and spacing tokens with contrast tests | [colour-type.md](assignment-5/task-4-colour-type/colour-type.md), [tokens.css](tokens.css), [contrast-check.mjs](contrast-check.mjs) | Partly done (WebAIM spot-check to add) |
+| 5 | 3 | Brand sheet: personality, voice, name, logo | [brand.md](assignment-5/task-3-brand/brand.md), [logo.svg](assignment-5/task-3-brand/logo.svg) | Partly done (spelling check to add; domain and handle checks pending the final name) |
+| 5 | 4 | Colour, type and spacing tokens with contrast tests | [colour-type.md](assignment-5/task-4-colour-type/colour-type.md), [tokens.css](tokens.css), [contrast-check.mjs](contrast-check.mjs) | Done |
 | 5 | 5 | MVP screen plan and sketches | [screens-plan.md](assignment-5/task-5-screens-plan/screens-plan.md), [sketches/](assignment-5/task-5-screens-plan/sketches/) | Done |
 | 5 | 6 | Assignment 5 quick check | [quick-check.md](assignment-5/task-6-quick-check/quick-check.md) | Done (commit screenshot to add after the push) |
 | 6 | 1 | Design system style guide | [design-system.md](assignment-6/task-1-design-system/design-system.md), [style-guide.png](assignment-6/task-1-design-system/style-guide.png); shared: [components.html](components.html), [components.css](components.css) | Done |
@@ -19,8 +19,7 @@ Design work for Assignments 5 and 6, one folder per task. Shared files live at t
 
 ## Still to add before submitting
 
-- [brand.md](assignment-5/task-3-brand/brand.md): ask a friend to spell "GeoLens", check the domains, and check the social handles.
-- [colour-type.md](assignment-5/task-4-colour-type/colour-type.md): spot-check three colour pairs on WebAIM.
+- [brand.md](assignment-5/task-3-brand/brand.md): ask a friend to spell "GeoLens" and record what they wrote. The domain and social handle checks are marked pending until the final name is chosen (see "Name decision" in the same file).
 - [accessibility.md](assignment-6/task-2-accessibility/accessibility.md): the Lighthouse score and issues after the fixes, and the `lighthouse-after.png` screenshot.
 - [week4-setup.md](assignment-6/task-5-week4-setup/week4-setup.md): add `node-version.png`, `vercel-dashboard.png` and `supabase-dashboard.png` to the Task 5 folder.
 - [quick-check.md](assignment-5/task-6-quick-check/quick-check.md) and [reflection.md](assignment-6/task-6-reflection/reflection.md): add `commit-history.png` to the Assignment 5 Task 6 and Assignment 6 Task 6 folders after the push.

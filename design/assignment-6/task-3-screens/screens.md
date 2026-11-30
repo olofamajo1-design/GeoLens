@@ -13,6 +13,8 @@ All text is clearly marked placeholder text, such as `[Sample claim — to be so
 | 3 | [accounts.html](../../screens/accounts.html) | See what each side claims in two disputed points, who claims it, where they agree and disagree, and the status of each claim | **Check the sources** | FR-03 Competing accounts, FR-04 Verification status | Yes |
 | 4 | [sources.html](../../screens/sources.html) | Open the original evidence behind every numbered claim, then save the story | **Save this story** | FR-05 Source references (Save reuses FR-12, already built) | Yes |
 
+03-accounts.png shows the screen after the Task 4 critique fixes.
+
 "Looks right on a phone" means: I checked each screen at 375px wide with a script in Edge and looked at its screenshot below. I have not tried them on a real phone.
 
 ## Responsive checklist

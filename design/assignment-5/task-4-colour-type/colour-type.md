@@ -42,7 +42,7 @@ Why the dark status pairs failed: the dark theme changed the status *text* colou
 
 Dark-mode hierarchy fix: dark `--color-primary` was the same teal as the accent (#65ded5), so headings, primary buttons and links all looked alike and the accent was no longer "used sparingly". Dark primary is now a pale blue-grey (#cfe0ef) for headings and primary buttons, and teal is kept for links and the focus ring only. This was a hierarchy fix, not a contrast fix: both versions pass, and headings and button text go from 11.06:1 to 13.28:1.
 
-Border #d8e0e7 is decorative (not text), so the 4.5:1 rule does not apply. WebAIM spot-check of three pairs (body text, button text, accent link): _(add result after checking)_.
+Border #d8e0e7 is decorative (not text), so the 4.5:1 rule does not apply. WebAIM spot-check of three pairs (body text, button text, accent link), done on 30 November 2026 on webaim.org/resources/contrastchecker: body text #112c44 on #f4f6f8 = 13.2:1 (Pass), button text #ffffff on #12334f = 13.02:1 (Pass), accent link #08777b on #f4f6f8 = 4.92:1 (Pass). All three pass WCAG AA for normal text and match the script results; WebAIM cuts the ratio off after two decimals while my script rounds it, so the last digit can differ by 0.01 (for example 13.2084 shows as 13.20 on WebAIM and 13.21 in the script).
 
 ## Typography
 
