@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who says what | GeoLens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Serif+4:wght@700&display=swap">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../components.css">
+  <link rel="stylesheet" href="screens.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="container screen-header">
+    <div class="screen-col">
+      <nav class="nav" aria-label="GeoLens screens">
+        <div class="nav__bar">
+          <a class="wordmark wordmark--small" href="quick-brief.html" aria-label="GeoLens"><span class="wordmark__geo">Geo</span><span class="wordmark__lens">Lens</span></a>
+          <button type="button" class="button button--secondary nav__toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        </div>
+        <ul class="nav__links" id="nav-links" role="list">
+          <li><a href="quick-brief.html">Quick Brief</a></li>
+          <li><a href="timeline.html">Timeline</a></li>
+          <li><a href="accounts.html" aria-current="page">Who says what</a></li>
+          <li><a href="sources.html">Sources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container screen" tabindex="-1">
+    <div class="screen-col flow">
+      <div class="flow--tight">
+        <a class="back-link" href="timeline.html" aria-label="Back to Timeline"><span aria-hidden="true">←</span> Timeline</a>
+        <h1>Who says what</h1>
+      </div>
+
+      <div class="alert alert--info">
+        <span class="alert__icon" aria-hidden="true">i</span>
+        <div>
+          <p class="alert__title">Design sample</p>
+          <p>Placeholder text, not yet fact-checked.</p>
+        </div>
+      </div>
+
+      <section class="flow--mid" aria-labelledby="point-1-heading">
+        <h2 id="point-1-heading">Disputed point 1: [Sample question — to be sourced]</h2>
+        <p class="point-summary"><strong>Where they disagree:</strong> [Sample one-line difference — to be sourced]</p>
+        <div class="account-pair">
+          <article class="account-card">
+            <div class="account-head">
+              <h3><span class="sr-only">Point 1: </span>Ukraine says</h3>
+              <span class="badge badge--warning"><span aria-hidden="true">⚠&#xFE0E;</span> Disputed</span>
+            </div>
+            <p class="account-who">[Sample official / outlet] for Ukraine</p>
+            <p>[Sample claim — to be sourced]</p>
+            <a class="source-link" href="sources.html#source-2">Source 2: [Publisher name]</a>
+          </article>
+          <article class="account-card">
+            <div class="account-head">
+              <h3><span class="sr-only">Point 1: </span>Russia says</h3>
+              <span class="badge badge--warning"><span aria-hidden="true">⚠&#xFE0E;</span> Disputed</span>
+            </div>
+            <p class="account-who">[Sample official / outlet] for Russia</p>
+            <p>[Sample claim — to be sourced]</p>
+            <a class="source-link" href="sources.html#source-3">Source 3: [Publisher name]</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="flow--mid" aria-labelledby="point-2-heading">
+        <h2 id="point-2-heading">Disputed point 2: [Sample question — to be sourced]</h2>
+        <p class="point-summary"><strong>Where they disagree:</strong> [Sample one-line difference — to be sourced]</p>
+        <div class="account-pair">
+          <article class="account-card">
+            <div class="account-head">
+              <h3><span class="sr-only">Point 2: </span>Ukraine says</h3>
+              <span class="badge badge--neutral"><span aria-hidden="true">?</span> Unverified</span>
+            </div>
+            <p class="account-who">[Sample official / outlet] for Ukraine</p>
+            <p>[Sample claim — to be sourced]</p>
+            <a class="source-link" href="sources.html#source-3">Source 3: [Publisher name]</a>
+          </article>
+          <article class="account-card">
+            <div class="account-head">
+              <h3><span class="sr-only">Point 2: </span>Russia says</h3>
+              <span class="badge badge--neutral"><span aria-hidden="true">?</span> Unverified</span>
+            </div>
+            <p class="account-who">[Sample official / outlet] for Russia</p>
+            <p>[Sample claim — to be sourced]</p>
+            <a class="source-link" href="sources.html#source-4">Source 4: [Publisher name]</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="summary-box" aria-labelledby="agree-heading">
+        <h2 id="agree-heading">Where they agree</h2>
+        <p>[Sample summary of what both accounts say — to be sourced]</p>
+      </section>
+
+      <section class="summary-box" aria-labelledby="disagree-heading">
+        <h2 id="disagree-heading">Where they disagree</h2>
+        <p>[Sample summary of what the accounts say differently — to be sourced]</p>
+      </section>
+
+      <section class="legend" aria-labelledby="legend-heading">
+        <h2 id="legend-heading">What the labels mean</h2>
+        <dl class="legend-list">
+          <div class="legend-row"><dt><span class="badge badge--success"><span aria-hidden="true">✓</span> Confirmed</span></dt><dd>At least two independent sources, or one original record.</dd></div>
+          <div class="legend-row"><dt><span class="badge badge--warning"><span aria-hidden="true">⚠&#xFE0E;</span> Disputed</span></dt><dd>Sources disagree about it.</dd></div>
+          <div class="legend-row"><dt><span class="badge badge--neutral"><span aria-hidden="true">?</span> Unverified</span></dt><dd>We have not been able to check it yet.</dd></div>
+          <div class="legend-row"><dt><span class="badge badge--outline"><span aria-hidden="true">–</span> Unknown</span></dt><dd>There is no reliable information yet.</dd></div>
+        </dl>
+      </section>
+
+      <a class="button button--primary button--block" href="sources.html">Check the sources</a>
+    </div>
+  </main>
+
+  <script src="screens.js"></script>
+</body>
+</html>

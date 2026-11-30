@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How we got here | GeoLens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Serif+4:wght@700&display=swap">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../components.css">
+  <link rel="stylesheet" href="screens.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="container screen-header">
+    <div class="screen-col">
+      <nav class="nav" aria-label="GeoLens screens">
+        <div class="nav__bar">
+          <a class="wordmark wordmark--small" href="quick-brief.html" aria-label="GeoLens"><span class="wordmark__geo">Geo</span><span class="wordmark__lens">Lens</span></a>
+          <button type="button" class="button button--secondary nav__toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        </div>
+        <ul class="nav__links" id="nav-links" role="list">
+          <li><a href="quick-brief.html">Quick Brief</a></li>
+          <li><a href="timeline.html" aria-current="page">Timeline</a></li>
+          <li><a href="accounts.html">Who says what</a></li>
+          <li><a href="sources.html">Sources</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container screen" tabindex="-1">
+    <div class="screen-col flow">
+      <div class="flow--tight">
+        <a class="back-link" href="quick-brief.html" aria-label="Back to Quick Brief"><span aria-hidden="true">←</span> Quick Brief</a>
+        <h1>How we got here</h1>
+      </div>
+
+      <div class="alert alert--info">
+        <span class="alert__icon" aria-hidden="true">i</span>
+        <div>
+          <p class="alert__title">Design sample</p>
+          <p>Placeholder text, not yet fact-checked.</p>
+        </div>
+      </div>
+
+      <section class="flow--tight" aria-labelledby="background-heading">
+        <h2 id="background-heading">Background</h2>
+        <p>[Short background paragraph — to be written and sourced. It will explain in plain words how the situation began.]</p>
+      </section>
+
+      <section aria-labelledby="timeline-heading">
+        <h2 id="timeline-heading">Timeline</h2>
+        <ol class="timeline-list" role="list">
+          <li class="timeline-item">
+            <p class="timeline-date">[date 1]</p>
+            <h3>[Sample event 1 — to be sourced]</h3>
+            <p>[One-line detail — to be sourced] <span class="source-ref"><span class="sr-only">Source </span>[1]</span></p>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-date">[date 2]</p>
+            <h3>[Sample event 2 — to be sourced]</h3>
+            <p>[One-line detail — to be sourced] <span class="source-ref"><span class="sr-only">Source </span>[2]</span></p>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-date">[date 3]</p>
+            <h3>[Sample event 3 — to be sourced]</h3>
+            <p>[One-line detail — to be sourced] <span class="source-ref"><span class="sr-only">Source </span>[2]</span></p>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-date">[date 4]</p>
+            <h3>[Sample event 4 — to be sourced]</h3>
+            <p>[One-line detail — to be sourced] <span class="source-ref"><span class="sr-only">Source </span>[3]</span></p>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-date">[date 5]</p>
+            <h3>[Sample event 5 — to be sourced]</h3>
+            <p>[One-line detail — to be sourced] <span class="source-ref"><span class="sr-only">Source </span>[4]</span></p>
+          </li>
+        </ol>
+      </section>
+
+      <a class="button button--primary button--block" href="accounts.html">Compare what each side says</a>
+    </div>
+  </main>
+
+  <script src="screens.js"></script>
+</body>
+</html>

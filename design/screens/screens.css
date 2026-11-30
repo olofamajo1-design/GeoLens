@@ -1,0 +1,140 @@
+/* GeoLens MVP screens: small extras on top of tokens.css and components.css.
+   Tokens only. The one value with no token is the 768px breakpoint (CSS variables
+   cannot be used inside @media). Mobile first. */
+
+/* ---------- Layout: one centred reading column, one left edge ---------- */
+.screen-col { max-width: var(--measure); margin-inline: auto; }
+.screen-header { padding-block: var(--space-4) 0; }
+.screen { padding-block: var(--space-6) var(--space-12); }
+.flow { display: grid; gap: var(--space-6); }
+.flow--tight { display: grid; gap: var(--space-2); }
+
+.sr-only {
+  position: absolute;
+  width: var(--border-thin);
+  height: var(--border-thin);
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- Headline block ---------- */
+.screen h1 { font-size: var(--text-2xl); }
+.screen .eyebrow { font-size: var(--text-sm); }
+.summary { color: var(--color-text-muted); font-size: var(--text-lg); }
+.reviewed {
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--color-tint);
+  font-size: var(--text-md);
+}
+
+/* ---------- Quick Brief box ---------- */
+.brief {
+  padding: var(--space-4);
+  border: var(--border-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+.brief > h2 { margin-bottom: var(--space-2); }
+.brief-list { display: grid; }
+.brief-item {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2);
+  padding-block: var(--space-4);
+  border-top: var(--border-thin) solid var(--color-border);
+}
+.brief-item:first-child { border-top: 0; }
+.source-ref { color: var(--color-text-muted); white-space: nowrap; }
+
+/* ---------- Status legend ---------- */
+.legend h2 { margin-bottom: var(--space-2); font-size: var(--text-lg); }
+.legend-list { display: grid; gap: var(--space-4); margin: 0; }
+.legend-row { display: grid; justify-items: start; gap: var(--space-1); }
+.legend-row dt, .legend-row dd { margin: 0; }
+.legend-row dd { color: var(--color-text-muted); }
+
+/* ---------- Back link ---------- */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--tap-min);
+  font-weight: var(--weight-bold);
+}
+
+/* ---------- Timeline: a vertical line with one marker per dated entry ---------- */
+.timeline-list { margin: 0; margin-inline-start: calc(var(--border-thin) + var(--space-2)); padding: 0; border-inline-start: var(--border-thin) solid var(--color-border); }
+.timeline-item { position: relative; display: grid; gap: var(--space-1); padding: var(--space-2) 0 var(--space-6) var(--space-6); }
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  inset-block-start: var(--space-2);
+  inset-inline-start: calc(-1 * (var(--border-thin) + var(--space-2)));
+  width: var(--space-4);
+  height: var(--space-4);
+  border: var(--border-thick) solid var(--color-accent);
+  border-radius: var(--radius-pill);
+  background: var(--color-bg);
+}
+.timeline-date { color: var(--color-text-muted); font-weight: var(--weight-bold); }
+.timeline-item h3 { font-size: var(--text-lg); }
+
+/* ---------- Competing accounts: two equal cards per disputed point ---------- */
+.flow--mid { display: grid; gap: var(--space-4); }
+.account-pair { display: grid; gap: var(--space-4); }
+.account-card {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: var(--border-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+.account-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); }
+.account-card h3 { font-size: var(--text-lg); }
+.account-who { font-weight: var(--weight-bold); }
+.point-summary { padding-inline-start: var(--space-4); border-inline-start: var(--border-thick) solid var(--color-accent); }
+.summary-box {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-tint);
+}
+.summary-box h2 { font-size: var(--text-lg); }
+
+/* ---------- Sources: one card per numbered source ---------- */
+.sample-note { color: var(--color-text-muted); }
+.source-list { display: grid; gap: var(--space-4); margin: 0; padding: 0; }
+.source-item {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  border: var(--border-thin) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+.source-item:target { outline: var(--border-thick) solid var(--color-accent); outline-offset: var(--space-1); }
+.source-num { color: var(--color-text-muted); font-weight: var(--weight-bold); }
+.source-publisher { font-weight: var(--weight-bold); }
+.source-date { color: var(--color-text-muted); }
+.source-link { display: inline-flex; align-items: center; min-height: var(--tap-min); font-weight: var(--weight-bold); }
+
+/* ---------- Save confirmation ---------- */
+.save-status { color: var(--color-success); font-weight: var(--weight-bold); }
+.save-status:empty { display: none; }
+
+/* ---------- Primary action: full width on a phone, natural width from tablet up ---------- */
+.button--block { display: flex; text-align: center; text-decoration: none; }
+.button--block:hover { text-decoration: underline; }
+
+@media (min-width: 768px) { /* breakpoint: no token */
+  .screen h1 { font-size: var(--text-3xl); }
+  .account-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .button--block { display: inline-flex; justify-self: start; padding-inline: var(--space-8); }
+}
