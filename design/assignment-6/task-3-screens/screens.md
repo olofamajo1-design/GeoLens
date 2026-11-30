@@ -39,6 +39,7 @@ Also checked:
 - The status badges (Confirmed, Disputed, Unverified) on the placeholder text only show how the labels look. None of them is a verdict.
 - The "Open source" links go to `#` and are marked as samples on the page and for screen readers.
 - The Accounts screen shows two disputed points, as FR-03 asks. The sketch for it shows one, and the screen repeats it.
+- **Task 4 refinement:** after the design review in [critique.md](../task-4-critique/critique.md), I refined the Accounts screen. Both claims in a pair now share one status, a "What the labels mean" legend was added, each card shows who claims it and links its source number to that item on the Sources screen, and each point starts with a one-line "Where they disagree". Screenshot 03 below shows this refined version; the earlier version is [before-accounts.png](../task-4-critique/before-accounts.png).
 - The fonts (Source Serif 4 and Inter) load from Google Fonts, so they need an internet connection. Without one the screens fall back to Georgia and the system font.
 
 ## Phone screenshots (375px wide)
