@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeoLens style guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Serif+4:wght@700&display=swap">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components.css">
+  <script>
+    // Start in the reader's system theme; the toggle below switches it.
+    document.documentElement.dataset.theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="page-header">
+    <div class="container page-header__inner">
+      <div>
+        <p class="wordmark"><span class="wordmark__geo">Geo</span><span class="wordmark__lens">Lens</span></p>
+        <p class="tagline">Beyond the headlines. Understand the world.</p>
+      </div>
+      <button type="button" class="button button--secondary" id="theme-toggle" aria-pressed="false">Dark mode</button>
+    </div>
+    <div class="container">
+      <h1>GeoLens style guide</h1>
+      <p class="intro">Every colour, size, space and corner on this page comes from <a href="tokens.css">tokens.css</a>.</p>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- 2. Colour -->
+    <section class="section container" aria-labelledby="colour-heading">
+      <h2 id="colour-heading">Colour</h2>
+      <ul class="swatches" role="list">
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-primary)"></span><span class="swatch__text"><code>--color-primary</code><span>Primary: masthead, buttons, headings</span><span class="swatch__hex">Light #12334f · Dark #cfe0ef</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-on-primary)"></span><span class="swatch__text"><code>--color-on-primary</code><span>Text on primary</span><span class="swatch__hex">Light #ffffff · Dark #0c1824</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-accent)"></span><span class="swatch__text"><code>--color-accent</code><span>Accent: links, active tab, focus ring (dark: links and focus only)</span><span class="swatch__hex">Light #08777b · Dark #65ded5</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-on-accent)"></span><span class="swatch__text"><code>--color-on-accent</code><span>Text on accent</span><span class="swatch__hex">Light #ffffff · Dark #0c1824</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-bg)"></span><span class="swatch__text"><code>--color-bg</code><span>Background: the page</span><span class="swatch__hex">Light #f4f6f8 · Dark #0c1824</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-surface)"></span><span class="swatch__text"><code>--color-surface</code><span>Surface: cards, boxes</span><span class="swatch__hex">Light #ffffff · Dark #132538</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-border)"></span><span class="swatch__text"><code>--color-border</code><span>Border: dividers, card edges</span><span class="swatch__hex">Light #d8e0e7 · Dark #2a4156</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-text)"></span><span class="swatch__text"><code>--color-text</code><span>Text: body copy</span><span class="swatch__hex">Light #112c44 · Dark #f0f5fa</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-text-muted)"></span><span class="swatch__text"><code>--color-text-muted</code><span>Muted: dates, captions, hints</span><span class="swatch__hex">Light #526477 · Dark #b0c0d0</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-tint)"></span><span class="swatch__text"><code>--color-tint</code><span>Tint: info alerts, quiet panels</span><span class="swatch__hex">Light #eef1f4 · Dark #143841</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-success)"></span><span class="swatch__text"><code>--color-success</code><span>Success: Confirmed</span><span class="swatch__hex">Light #1b7a3d · Dark #6fd39a</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-success-bg)"></span><span class="swatch__text"><code>--color-success-bg</code><span>Success background</span><span class="swatch__hex">Light #e7f4ec · Dark #133a2b</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-warning)"></span><span class="swatch__text"><code>--color-warning</code><span>Warning: Disputed</span><span class="swatch__hex">Light #8a5a00 · Dark #f2c14e</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-warning-bg)"></span><span class="swatch__text"><code>--color-warning-bg</code><span>Warning background</span><span class="swatch__hex">Light #fdf3e1 · Dark #3a2f12</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-error)"></span><span class="swatch__text"><code>--color-error</code><span>Error: form errors, failed loads</span><span class="swatch__hex">Light #b42318 · Dark #ff8a80</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-error-bg)"></span><span class="swatch__text"><code>--color-error-bg</code><span>Error background</span><span class="swatch__hex">Light #fdecea · Dark #3d1d1f</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-neutral-status)"></span><span class="swatch__text"><code>--color-neutral-status</code><span>Neutral status: Unverified, Unknown</span><span class="swatch__hex">Light #526477 · Dark #b0c0d0</span></span></li>
+        <li class="swatch"><span class="swatch__chip" style="--chip: var(--color-neutral-status-bg)"></span><span class="swatch__text"><code>--color-neutral-status-bg</code><span>Neutral status background</span><span class="swatch__hex">Light #eef1f4 · Dark #1d3044</span></span></li>
+      </ul>
+    </section>
+
+    <!-- 3. Type scale -->
+    <section class="section container" aria-labelledby="type-heading">
+      <h2 id="type-heading">Type scale</h2>
+      <p class="section__note">Headings: Source Serif 4, bold. Body: Inter, regular and bold.</p>
+      <ul class="type-scale" role="list">
+        <li class="type-row"><span class="type-row__label"><code>--text-3xl</code> · 40px · heading</span><p class="sample sample--heading sample--3xl">Beyond the headlines</p></li>
+        <li class="type-row"><span class="type-row__label"><code>--text-2xl</code> · 32px · heading</span><p class="sample sample--heading sample--2xl">What led to the war</p></li>
+        <li class="type-row"><span class="type-row__label"><code>--text-xl</code> · 24px · heading</span><p class="sample sample--heading sample--xl">Who says what</p></li>
+        <li class="type-row"><span class="type-row__label"><code>--text-lg</code> · 20px · body</span><p class="sample sample--lg">A one-line summary of the story.</p></li>
+        <li class="type-row"><span class="type-row__label"><code>--text-md</code> · 16px · body</span><p class="sample sample--md">Body text: plain words, short sentences, the "why" first.</p></li>
+        <li class="type-row"><span class="type-row__label"><code>--text-sm</code> · 14px · body</span><p class="sample sample--sm">Hints, badges and metadata.</p></li>
+        <li class="type-row"><span class="type-row__label"><code>--text-xs</code> · 12px · body</span><p class="sample sample--xs">Eyebrows and small labels.</p></li>
+      </ul>
+    </section>
+
+    <!-- 4. Spacing scale -->
+    <section class="section container" aria-labelledby="spacing-heading">
+      <h2 id="spacing-heading">Spacing scale</h2>
+      <ul class="space-scale" role="list">
+        <li class="space-row"><span class="space-row__bar" style="--size: var(--space-1)"></span><span><code>--space-1</code> · 4px</span></li>
+        <li class="space-row"><span class="space-row__bar" style="--size: var(--space-2)"></span><span><code>--space-2</code> · 8px</span></li>
+        <li class="space-row"><span class="space-row__bar" style="--size: var(--space-4)"></span><span><code>--space-4</code> · 16px</span></li>
+        <li class="space-row"><span class="space-row__bar" style="--size: var(--space-6)"></span><span><code>--space-6</code> · 24px</span></li>
+        <li class="space-row"><span class="space-row__bar" style="--size: var(--space-8)"></span><span><code>--space-8</code> · 32px</span></li>
+        <li class="space-row"><span class="space-row__bar" style="--size: var(--space-12)"></span><span><code>--space-12</code> · 48px</span></li>
+      </ul>
+    </section>
+
+    <!-- 5. Buttons -->
+    <section class="section container" aria-labelledby="buttons-heading">
+      <h2 id="buttons-heading">Buttons</h2>
+      <div class="button-row">
+        <button type="button" class="button button--primary">See how we got here</button>
+        <button type="button" class="button button--secondary">Save story</button>
+        <button type="button" class="button button--primary" disabled>Disabled</button>
+        <button type="button" class="button button--primary" aria-busy="true" aria-disabled="true"><span class="spinner" aria-hidden="true"></span>Loading…</button>
+      </div>
+    </section>
+
+    <!-- 6. Text input -->
+    <section class="section container" aria-labelledby="input-heading">
+      <h2 id="input-heading">Text input</h2>
+      <div class="fields">
+        <div class="field">
+          <label for="search-default">Search stories</label>
+          <p class="field__hint" id="search-default-hint">Try a country, a person or an event.</p>
+          <input id="search-default" type="search" aria-describedby="search-default-hint">
+        </div>
+        <div class="field field--error">
+          <label for="search-error">Search stories</label>
+          <p class="field__hint" id="search-error-hint">Try a country, a person or an event.</p>
+          <input id="search-error" type="search" value="a" aria-invalid="true" aria-describedby="search-error-hint search-error-message">
+          <p class="field__error" id="search-error-message" aria-live="polite"><span aria-hidden="true">⚠&#xFE0E;</span> Please type at least 2 letters.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Story card -->
+    <section class="section container" aria-labelledby="card-heading">
+      <h2 id="card-heading">Story card</h2>
+      <article class="card">
+        <div class="card__image" aria-hidden="true"></div>
+        <div class="card__body">
+          <p class="eyebrow">Geopolitics · Analysis</p>
+          <h3 class="card__title"><a href="#card-heading">What led to the Russia–Ukraine war</a></h3>
+          <p class="card__summary">The background, a dated timeline and what each side says, on one page.</p>
+          <p class="card__date"><time datetime="2026-11-29">29 Nov 2026</time></p>
+        </div>
+      </article>
+    </section>
+
+    <!-- 8. Navigation bar -->
+    <section class="section container" aria-labelledby="nav-heading">
+      <h2 id="nav-heading">Navigation bar</h2>
+      <nav class="nav" aria-label="Sections (example)">
+        <div class="nav__bar">
+          <a class="wordmark wordmark--small" href="#nav-heading" aria-label="GeoLens"><span class="wordmark__geo">Geo</span><span class="wordmark__lens">Lens</span></a>
+          <button type="button" class="button button--secondary nav__toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        </div>
+        <ul class="nav__links" id="nav-links" role="list">
+          <li><a href="#nav-heading">Nigeria</a></li>
+          <li><a href="#nav-heading">Africa</a></li>
+          <li><a href="#nav-heading">World</a></li>
+          <li><a href="#nav-heading" aria-current="page">Geopolitics</a></li>
+          <li><a href="#nav-heading">History</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <!-- 9. Badges -->
+    <section class="section container" aria-labelledby="badges-heading">
+      <h2 id="badges-heading">Verification badges</h2>
+      <p class="section__note">Every status has a word and an icon, never colour alone.</p>
+      <ul class="badges" role="list">
+        <li><span class="badge badge--success"><span aria-hidden="true">✓</span> Confirmed</span></li>
+        <li><span class="badge badge--warning"><span aria-hidden="true">⚠&#xFE0E;</span> Disputed</span></li>
+        <li><span class="badge badge--neutral"><span aria-hidden="true">?</span> Unverified</span></li>
+        <li><span class="badge badge--outline"><span aria-hidden="true">–</span> Unknown</span></li>
+      </ul>
+    </section>
+
+    <!-- 10. Alerts -->
+    <section class="section container" aria-labelledby="alerts-heading">
+      <h2 id="alerts-heading">Alerts</h2>
+      <div class="stack">
+        <div class="alert alert--info">
+          <span class="alert__icon" aria-hidden="true">i</span>
+          <div>
+            <p class="alert__title">Synthetic preview</p>
+            <p>This article makes no claim of real-world verification.</p>
+          </div>
+        </div>
+        <div class="alert alert--error" role="alert">
+          <span class="alert__icon" aria-hidden="true">!</span>
+          <div>
+            <p class="alert__title">We couldn't load this story.</p>
+            <p>Please try again.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer container">
+    <p>GeoLens design system · tokens: <a href="tokens.css">tokens.css</a> · components: <a href="components.css">components.css</a></p>
+  </footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const themeButton = document.getElementById("theme-toggle");
+      const showTheme = () => themeButton.setAttribute("aria-pressed", String(root.dataset.theme === "dark"));
+      themeButton.addEventListener("click", () => { root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark"; showTheme(); });
+      showTheme();
+
+      const menuButton = document.querySelector(".nav__toggle");
+      const links = document.getElementById("nav-links");
+      const setMenu = (open) => { menuButton.setAttribute("aria-expanded", String(open)); links.classList.toggle("is-open", open); };
+      menuButton.addEventListener("click", () => setMenu(menuButton.getAttribute("aria-expanded") !== "true"));
+      document.querySelector(".nav").addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") { setMenu(false); menuButton.focus(); }
+      });
+    })();
+  </script>
+</body>
+</html>
