@@ -1,7 +1,7 @@
 # GeoLens — Assignment 5 Quick Check
 
 **Repository:** https://github.com/olofamajo1-design/GeoLens
-**Commit history screenshot:** commit-history.png (added after the final push)
+**Commit history screenshot:** [commit-history.png](commit-history.png)
 
 **1. Name two of the five design fundamentals and give a quick rule for each.**
 Hierarchy: each screen has one main heading and one main button, so the eye knows where to look first. Spacing: use a fixed scale (4, 8, 16, 24, 32, 48 px) so the gaps look even and intentional.
